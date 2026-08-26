@@ -4,6 +4,12 @@
 
 O projeto utiliza menus interativos, combate por turnos, criação de personagem, sistema de níveis, inventário, árvore de habilidades, missões, forja, materiais e artes em ASCII para deixar a experiência mais visual dentro do console.
 
+Para jogar cole este comando no terminal
+
+```bash
+start rodar_compilado.bat
+```
+
 ---
 
 ## 📌 Sobre o Projeto
